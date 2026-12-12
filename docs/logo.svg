@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 128 128" role="img" aria-label="VoiceReader logo">
+  <title>VoiceReader logo</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0b1120"/></linearGradient>
+    <linearGradient id="ac" gradientUnits="userSpaceOnUse" x1="16" y1="16" x2="112" y2="112"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#fb7185" stop-opacity=".22"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect width="128" height="128" rx="28" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="26.5" fill="none" stroke="url(#ac)" stroke-opacity=".45" stroke-width="3"/>
+  <g fill="none" stroke="url(#ac)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 50q-16-10-40-6v50q24-4 40 6 16-10 40-6V44q-24-4-40 6z"/>
+    <path d="M64 50v50"/>
+    <path d="M46 28q9-8 18 0t18 0" stroke-width="5"/>
+  </g>
+</svg>
